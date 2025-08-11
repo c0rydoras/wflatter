@@ -15,7 +15,7 @@ def filename(z: str):
     return "." + md5(z.encode()).hexdigest() + "-lattice.txt"
 
 
-def flatter[T: Matrix_integer_dense](M: T) -> Matrix_integer_dense:
+def flatter(M: Matrix_integer_dense) -> Matrix_integer_dense:
     """Run flatter on a given lattice."""
     z = matrix_to_string(M)
     lfile = Path(filename(z))
